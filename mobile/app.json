@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "RouteBite AI",
+    "slug": "routebite-ai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "RouteBite AI uses your location to set your starting point when you choose 'Use current location'."
+      }
+    },
+    "android": {
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "package": "com.routebite.ai"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "RouteBite AI uses your location to set your starting point when you choose 'Use current location'."
+        }
+      ]
+    ]
+  }
+}
